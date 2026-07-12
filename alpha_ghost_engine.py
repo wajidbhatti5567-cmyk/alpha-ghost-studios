@@ -2,7 +2,8 @@ import os
 import random
 import logging
 from moviepy.video.io.VideoFileClip import VideoFileClip
-from moviepy.editor import * 
+from moviepy import *
+
 
 
 # Setup logging for production monitoring
