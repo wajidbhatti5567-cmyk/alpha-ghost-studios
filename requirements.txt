@@ -12,7 +12,7 @@ urllib3==2.0.7
 
 # Environment and Utility
 python-dotenv==1.0.0
-numpy==1.26.0
+numpy
 
 # Logging and System
 tqdm==4.66.1
