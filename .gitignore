@@ -1,0 +1,18 @@
+AlphaGhostStudio/
+├── src/
+│   ├── engine/
+│   │   ├── __init__.py
+│   │   ├── core_engine.py       # Main Logic
+│   │   ├── scene_generator.py   # AI Integration
+│   │   ├── editor.py            # MoviePy logic
+│   │   └── utils.py             # Helpers
+│   ├── models/                  # Data structures
+│   ├── config/                  # Configuration loaders
+│   └── tests/                   # Testing files
+├── assets/                      # Intro, Outro, SFX
+├── logs/                        # Production logs
+├── .gitignore                   # Security
+├── requirements.txt             # Dependencies
+├── README.md                    # Documentation
+├── LICENSE                      # Legal terms
+└── main.py                      # Execution entry point
