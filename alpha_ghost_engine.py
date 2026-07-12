@@ -1,7 +1,9 @@
 import os
 import random
 import logging
-from moviepy.editor import *
+from moviepy.video.io.VideoFileClip import VideoFileClip
+from moviepy.editor import * 
+
 
 # Setup logging for production monitoring
 logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
